@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combos | El Tazón</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header id="header">
+        <nav class="navbar">
+            <a class="logo" href="index.html">☕ El Tazón</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#menu">Menú</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#resenas">Reseñas</a></li>
+                <li><a href="index.html#reserva">Reserva</a></li>
+            </ul>
+
+            <a href="index.html#reserva" class="btn btn-nav">Reservar</a>
+        </nav>
+    </header>
+
+
+    <main>
+        <section class="catalogo-page">
+            
+            <div class="catalogo-header">
+                <a class="btn btn-outline" href="index.html#menu">← Volver</a>
+                <span class="eyebrow">EL TAZÓN</span>
+                <h1>Combos</h1>
+                <p>Recomendados del Tazón, desayunos y combos para compartir.</p>
+            </div>
+
+            <div class="productos">
+<article class="producto reveal visible">
+    <!-- Contenedor exclusivo para el combo de criollos -->
+    <div class="producto-imagen-foto foto-combo-criollos">
+        <img src="img/simplecroio.jpeg" alt="combo simple de criollos">
+    </div>
+
+    <h3>Desayuno Express (Criollos)</h3>
+    <p>Infusión + 2 criollos.</p>
+    <div class="producto-precio">$6.900</div>
+
+    <button type="button" onclick="agregarProducto('Desayuno Express (Criollos)', 6900)">
+        🛒 Agregar al carrito
+    </button>
+</article>
+                <article class="producto">
+    <div class="producto-imagen-foto">
+        <img src="img/simple-medialunas.jpeg" alt="Combo Simple de Medialunas">
+    </div>
+
+    <h3>Combo Simple</h3>
+    <p>Infusión a elección + 2 medialunas.</p>
+
+    <strong>$7.500</strong>
+
+    <button onclick="agregarProducto('Combo Simple (2 Medialunas)', 7500)">
+        🛒 Agregar al carrito
+    </button>
+</article>
+
+                <article class="producto reveal visible">
+    <!-- Contenedor exclusivo para el combo de café y tostado -->
+    <div class="producto-imagen-foto foto-combo-tostado">
+        <img src="img/cafetostado.jpeg" alt="Tazón y Tostado">
+    </div>
+
+    <h3>Tazón + Tostado miga</h3>
+    <p>Tostado de jamón y queso + infusión a elección.</p>
+    <div class="producto-precio">$13.000</div>
+
+    <button type="button" onclick="agregarProducto('Tazón + Tostado miga', 13000)">
+        🛒 Agregar al carrito
+    </button>
+</article>
+
+                <article class="producto reveal visible">
+    <div class="producto-imagen-foto foto-combo-torta">
+        <img src="img/torta.jpeg" alt="Tazón y Torta">
+    </div>
+                    <h3>Tazón + Torta</h3>
+                    <p>Torta según disponibilidad.</p>
+                    <div class="producto-precio">$13.500</div>
+                    <button type="button" onclick="agregarProducto('Tazón + Torta', 13500)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="producto reveal visible">
+                    <div class="producto-imagen">🥑</div>
+                    <h3>Tostón + Jarrón</h3>
+                    <p>Pan masa madre, queso crema, palta, huevo y jarrón.</p>
+                    <div class="producto-precio">$12.000</div>
+                    <button type="button" onclick="agregarProducto('Tostón + Jarrón', 12000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="producto reveal visible">
+    <!-- Contenedor exclusivo para la foto del combo completo -->
+    <div class="producto-imagen-foto foto-combo-completo">
+        <img src="img/completo.jpeg" alt="Combo Completo">
+    </div>
+
+    <h3>Completo</h3>
+    <p>Tazón, 2 medialunas o criollos, queso, mermelada y jugo de naranja.</p>
+    <div class="producto-precio">$10.500</div>
+
+    <button type="button" onclick="agregarProducto('Completo', 10500)">
+        🛒 Agregar al carrito
+    </button>
+</article>
+
+            <article class="producto reveal visible">
+    <!-- Contenedor exclusivo para el combo Light -->
+    <div class="producto-imagen-foto foto-combo-light">
+        <img src="/img/light.jpeg" alt="Combo Light">
+    </div>
+
+    <h3>Light</h3>
+    <p>Tazón, 2 tostadas multicereal, queso, mermelada y jugo de naranja.</p>
+    <div class="producto-precio">$9.900</div>
+
+    <button type="button" onclick="agregarProducto('Light', 9900)">
+        🛒 Agregar al carrito
+    </button>
+</article>
+
+                <article class="producto reveal visible">
+    <!-- Contenedor exclusivo para la foto del combo campo individual -->
+    <div class="producto-imagen-foto foto-combo-campo">
+        <img src="img/campoindividual.jpeg" alt="Combo Campo">
+    </div>
+
+    <h3>Campo</h3>
+    <p>Tazón, 2 tostadas pan casero, manteca, dulce de leche y jugo de naranja.</p>
+    <div class="producto-precio">$9.900</div>
+
+    <button type="button" onclick="agregarProducto('Campo', 9900)">
+        🛒 Agregar al carrito
+    </button>
+</article>
+                <article class="producto reveal visible">
+                    <div class="producto-imagen">🍳</div>
+                    <h3>Americano</h3>
+                    <p>Tazón, 2 tostadas multicereal, huevo revuelto, queso crema, jamón, palta, frutas cortadas y jugo de naranja.</p>
+                    <div class="producto-precio">$15.000</div>
+                    <button type="button" onclick="agregarProducto('Americano', 15000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="producto reveal visible">
+                    <div class="producto-imagen">🥤</div>
+                    <h3>Tostado + Licuado</h3>
+                    <p>Tostado de JyQ, licuado a elección.</p>
+                    <div class="producto-precio">$16.000</div>
+                    <button type="button" onclick="agregarProducto('Tostado + Licuado', 16000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="producto reveal visible">
+                    <div class="producto-imagen">🍫</div>
+                    <h3>Submarino + Medialuna</h3>
+                    <p>Jarrón y 1 medialuna.</p>
+                    <div class="producto-precio">$6.000</div>
+                    <button type="button" onclick="agregarProducto('Submarino + Medialuna', 6000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="producto reveal visible">
+                    <div class="producto-imagen">🥤</div>
+                    <h3>Tostado + gaseosa</h3>
+                    <p>Tostado de JyQ y gaseosa de 350cc.</p>
+                    <div class="producto-precio">$13.500</div>
+                    <button type="button" onclick="agregarProducto('Tostado + gaseosa', 13500)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="producto reveal visible">
+    <!-- Contenedor exclusivo para el combo Campo para compartir -->
+    <div class="producto-imagen-foto foto-combo-campo-compartir">
+        <img src="img/campocomp2.jpeg" alt="Campo para compartir">
+    </div>
+
+    <h3>Campo para compartir</h3>
+    <p>2 Tazones, 4 tostadas pan casero, 2 mafaldas, manteca, dulce de leche y 2 jugos de naranja.</p>
+    <div class="producto-precio">$27.000</div>
+
+    <button type="button" onclick="agregarProducto('Campo para compartir', 27000)">
+        🛒 Agregar al carrito
+    </button>
+</article>
+
+                <article class="producto reveal visible">
+                    <div class="producto-imagen">🍳</div>
+                    <h3>Americano para compartir</h3>
+                    <p>2 Tazones, 4 tostadas multicereal, huevo revuelto, queso crema, jamón, palta, frutas y 2 jugos de naranja.</p>
+                    <div class="producto-precio">$29.000</div>
+                    <button type="button" onclick="agregarProducto('Americano para compartir', 29000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="producto reveal visible">
+                    <div class="producto-imagen">🍰</div>
+                    <h3>Glotón</h3>
+                    <p>2 Tazones, 1 porción de torta, 2 sándwiches de copetín, 2 medialunas o criollos y 2 jugos de naranja.</p>
+                    <div class="producto-precio">$28.000</div>
+                    <button type="button" onclick="agregarProducto('Glotón', 28000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="producto reveal visible">
+                    <div class="producto-imagen">🍰</div>
+                    <h3>Delicia</h3>
+                    <p>2 tazones + 1 torta.</p>
+                    <div class="producto-precio">$18.000</div>
+                    <button type="button" onclick="agregarProducto('Delicia', 18000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="producto reveal visible">
+                    <div class="producto-imagen">🥤</div>
+                    <h3>Fresco</h3>
+                    <p>2 licuados + 1 tostado (banana, frutilla o durazno).</p>
+                    <div class="producto-precio">$23.500</div>
+                    <button type="button" onclick="agregarProducto('Fresco', 23500)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+            <article class="producto reveal visible">
+    <!-- Contenedor exclusivo para el combo de 2 tazones + 1 tostado -->
+    <div class="producto-imagen-foto foto-combo-dos-tazones-tostado">
+        <img src="img/cafestostadosjpeg.jpeg" alt="2 Tazones + 1 Tostado">
+    </div>
+
+    <h3>Tazón y tostado</h3>
+    <p>2 tazones + 1 tostado JyQ.</p>
+    <div class="producto-precio">$17.000</div>
+
+    <button type="button" onclick="agregarProducto('Tazón y tostado', 17000)">
+        🛒 Agregar al carrito
+    </button>
+</article>
+
+            </div>
+        </section>
+    </main>
+
+    <button id="abrirCarrito" class="cart-float">
+        🛒 <span id="cantidadProductos">0</span>
+    </button>
+
+    <aside class="carrito" id="carrito">
+        <div class="carrito-header">
+            <div>
+                <span class="eyebrow">PEDIDO</span>
+                <h2>Mi carrito</h2>
+            </div>
+            <button id="cerrarCarrito" class="icon-button">✕</button>
+        </div>
+
+        <div id="listaCarrito" class="lista-carrito"></div>
+
+        <div id="carritoVacio" class="carrito-empty">
+            <span>🛒</span>
+            <p>Tu carrito está vacío.</p>
+        </div>
+
+        <div class="carrito-footer">
+            <div class="total-row">
+                <span>Total</span>
+                <strong id="total">$0</strong>
+            </div>
+            <button id="enviarWhatsapp" class="btn whatsapp-button">
+                Finalizar pedido por WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <script src="carrito.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

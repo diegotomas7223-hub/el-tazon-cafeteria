@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafés | El Tazón</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+    <header id="header">
+        <nav class="navbar">
+            <a class="logo" href="index.html">☕ El Tazón</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#menu">Menú</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#resenas">Reseñas</a></li>
+                <li><a href="index.html#reserva">Reserva</a></li>
+            </ul>
+
+            <a href="index.html#reserva" class="btn btn-nav">Reservar</a>
+        </nav>
+    </header>
+
+    <!-- =========================
+         CONTENIDO PRINCIPAL
+    ========================== -->
+    <main class="catalogo-page">
+
+        <div class="catalogo-header">
+            <a class="btn btn-outline" href="index.html#menu">← Volver al Menú</a>
+            <span class="eyebrow">EL TAZÓN</span>
+            <h1>Cafés & Infusiones</h1>
+            <p>Elegí tu café favorito en el tamaño y presentación que más te guste.</p>
+        </div>
+
+        <!-- =========================
+             CAFÉ CLÁSICO (POR TAMAÑO Y VARIEDAD)
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>CAFÉ CLÁSICO</span>
+                <h2>Variedades Tradicionales</h2>
+                <p>Elegí la infusión y el tamaño de tu preferencia:</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- POCILLO -->
+                <article class="producto">
+                    <div class="producto-imagen">☕</div>
+                    <h3>Pocillo</h3>
+                    <p>Ideal para un shot corto e intenso.</p>
+
+                    <div class="selector-infusion">
+                        <label for="infusion-pocillo">Elegí la infusión:</label>
+                        <select id="infusion-pocillo" class="select-infusion">
+                            <option value="Espresso">Espresso</option>
+                            <option value="Ristretto">Ristretto</option>
+                            <option value="Doppio">Doppio</option>
+                            <option value="Americano">Americano</option>
+                            <option value="Macchiato">Macchiato</option>
+                            <option value="Flat White">Flat White</option>
+                            <option value="Latte">Latte</option>
+                            <option value="Capuchino">Capuchino</option>
+                            <option value="Café con leche">Café con leche</option>
+                        </select>
+                    </div>
+
+                    <strong>$3.700</strong>
+
+                    <button onclick="agregarCafeConInfusion('Pocillo', 3700, 'infusion-pocillo')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- JARRITO -->
+                <article class="producto">
+                    <div class="producto-imagen-foto foto-jarrito">
+                        <img src="img/jarrito.jpeg" alt="Café en Jarrito">
+                    </div>
+                    <h3>Jarrito</h3>
+                    <p>El tamaño clásico perfecto para acompañar.</p>
+
+                    <div class="selector-infusion">
+                        <label for="infusion-jarrito">Elegí la infusión:</label>
+                        <select id="infusion-jarrito" class="select-infusion">
+                            <option value="Espresso">Espresso</option>
+                            <option value="Ristretto">Ristretto</option>
+                            <option value="Doppio">Doppio</option>
+                            <option value="Americano">Americano</option>
+                            <option value="Macchiato">Macchiato</option>
+                            <option value="Flat White">Flat White</option>
+                            <option value="Latte">Latte</option>
+                            <option value="Capuchino">Capuchino</option>
+                            <option value="Café con leche">Café con leche</option>
+                        </select>
+                    </div>
+
+                    <strong>$3.800</strong>
+
+                    <button onclick="agregarCafeConInfusion('Jarrito', 3800, 'infusion-jarrito')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- JARRÓN -->
+                <article class="producto">
+                    <div class="producto-imagen">☕</div>
+                    <h3>Jarrón</h3>
+                    <p>Mayor cantidad para disfrutar sin apuros.</p>
+
+                    <div class="selector-infusion">
+                        <label for="infusion-jarron">Elegí la infusión:</label>
+                        <select id="infusion-jarron" class="select-infusion">
+                            <option value="Espresso">Espresso</option>
+                            <option value="Ristretto">Ristretto</option>
+                            <option value="Doppio">Doppio</option>
+                            <option value="Americano">Americano</option>
+                            <option value="Macchiato">Macchiato</option>
+                            <option value="Flat White">Flat White</option>
+                            <option value="Latte">Latte</option>
+                            <option value="Capuchino">Capuchino</option>
+                            <option value="Café con leche">Café con leche</option>
+                        </select>
+                    </div>
+
+                    <strong>$4.000</strong>
+
+                    <button onclick="agregarCafeConInfusion('Jarrón', 4000, 'infusion-jarron')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- TAZÓN -->
+                <article class="producto especial">
+                    <div class="producto-imagen">🥣</div>
+                    <h3>Tazón</h3>
+                    <p>Nuestra medida insignia. Tamaño generoso.</p>
+
+                    <div class="selector-infusion">
+                        <label for="infusion-tazon">Elegí la infusión:</label>
+                        <select id="infusion-tazon" class="select-infusion">
+                            <option value="Espresso">Espresso</option>
+                            <option value="Ristretto">Ristretto</option>
+                            <option value="Doppio">Doppio</option>
+                            <option value="Americano">Americano</option>
+                            <option value="Macchiato">Macchiato</option>
+                            <option value="Flat White">Flat White</option>
+                            <option value="Latte">Latte</option>
+                            <option value="Capuchino">Capuchino</option>
+                            <option value="Café con leche">Café con leche</option>
+                        </select>
+                    </div>
+
+                    <strong>$4.500</strong>
+
+                    <button onclick="agregarCafeConInfusion('Tazón', 4500, 'infusion-tazon')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =========================
+             ESPECIALIDADES CALIENTES
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>CAFÉ DE ESPECIALIDAD</span>
+                <h2>Especialidades Calientes</h2>
+                <p>Nuestras recetas exclusivas servidas a temperatura perfecta.</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- CON PANA -->
+                <article class="producto">
+                    <div class="producto-imagen">☕</div>
+                    <h3>Con Pana</h3>
+                    <p>Café expreso servido con abundante crema batida.</p>
+
+                    <div class="variantes">
+                        <div class="variante-item">
+                            <span>Jarrón — <strong>$6.000</strong></span>
+                            <button onclick="agregarProducto('Con pana - Jarrón', 6000)">🛒 Agregar</button>
+                        </div>
+                        <div class="variante-item">
+                            <span>Tazón — <strong>$6.500</strong></span>
+                            <button onclick="agregarProducto('Con pana - Tazón', 6500)">🛒 Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- VIENÉS -->
+                <article class="producto">
+                    <div class="producto-imagen">☕</div>
+                    <h3>Vienés</h3>
+                    <p>Cremoso Latte con un copete de crema batida.</p>
+
+                    <div class="variantes">
+                        <div class="variante-item">
+                            <span>Jarrón — <strong>$6.500</strong></span>
+                            <button onclick="agregarProducto('Vienés - Jarrón', 6500)">🛒 Agregar</button>
+                        </div>
+                        <div class="variante-item">
+                            <span>Tazón — <strong>$6.800</strong></span>
+                            <button onclick="agregarProducto('Vienés - Tazón', 6800)">🛒 Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- MOCCA -->
+                <article class="producto">
+                    <div class="producto-imagen">☕</div>
+                    <h3>Mocca</h3>
+                    <p>Latte combinado con salsa de chocolate artesanal.</p>
+
+                    <div class="variantes">
+                        <div class="variante-item">
+                            <span>Jarrón — <strong>$6.500</strong></span>
+                            <button onclick="agregarProducto('Mocca - Jarrón', 6500)">🛒 Agregar</button>
+                        </div>
+                        <div class="variante-item">
+                            <span>Tazón — <strong>$7.000</strong></span>
+                            <button onclick="agregarProducto('Mocca - Tazón', 7000)">🛒 Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- LATTE CROCANTE -->
+                <article class="producto reveal visible">
+                    <div class="producto-imagen-foto foto-cafe-crocante">
+                        <img src="img/crocante.jpeg" alt="Café Crocante">
+                    </div>
+                    <h3>Latte Crocante</h3>
+                    <p>Latte con suave dulce de leche y crocante de maní.</p>
+
+                    <div class="variantes">
+                        <div class="variante-item">
+                            <span>Jarrón — <strong>$6.600</strong></span>
+                            <button onclick="agregarProducto('Latte crocante - Jarrón', 6600)">🛒 Agregar</button>
+                        </div>
+                        <div class="variante-item">
+                            <span>Tazón — <strong>$7.100</strong></span>
+                            <button onclick="agregarProducto('Latte crocante - Tazón', 7100)">🛒 Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- LATTES SABORIZADOS -->
+                <article class="producto">
+                    <div class="producto-imagen">☕</div>
+                    <h3>Lattes Saborizados</h3>
+                    <p>Aromatizado a elección: Vainilla, Caramelo, Avellana, Matcga, Lavanda, Caramelo y sal, Frambuesa, Toffe y Pistacho.</p>
+
+                    <div class="variantes">
+                        <div class="variante-item">
+                            <span>Jarrón — <strong>$6.000</strong></span>
+                            <button onclick="agregarProducto('Latte saborizado - Jarrón', 6000)">🛒 Agregar</button>
+                        </div>
+                        <div class="variante-item">
+                            <span>Tazón — <strong>$6.500</strong></span>
+                            <button onclick="agregarProducto('Latte saborizado - Tazón', 6500)">🛒 Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- LATTE NUTELLA -->
+                <article class="producto">
+                    <div class="producto-imagen">🍫</div>
+                    <h3>Latte Nutella</h3>
+                    <p>Latte infusionado y decorado con deliciosa Nutella.</p>
+
+                    <div class="variantes">
+                        <div class="variante-item">
+                            <span>Jarrón — <strong>$6.300</strong></span>
+                            <button onclick="agregarProducto('Latte Nutella - Jarrón', 6300)">🛒 Agregar</button>
+                        </div>
+                        <div class="variante-item">
+                            <span>Tazón — <strong>$6.900</strong></span>
+                            <button onclick="agregarProducto('Latte Nutella - Tazón', 6900)">🛒 Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- NUTTY LATTE -->
+                <article class="producto">
+                    <div class="producto-imagen">🌰</div>
+                    <h3>Nutty Latte</h3>
+                    <p>Saborizado con jarabe de avellanas y espolvoreado con canela.</p>
+
+                    <div class="variantes">
+                        <div class="variante-item">
+                            <span>Jarrón — <strong>$6.300</strong></span>
+                            <button onclick="agregarProducto('Nutty latte - Jarrón', 6300)">🛒 Agregar</button>
+                        </div>
+                        <div class="variante-item">
+                            <span>Tazón — <strong>$6.500</strong></span>
+                            <button onclick="agregarProducto('Nutty latte - Tazón', 6500)">🛒 Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- VIENÉS DE OREO -->
+                <article class="producto">
+                    <div class="producto-imagen">🍪</div>
+                    <h3>Vienés de Oreo</h3>
+                    <p>Latte cremoso con trozos de galletita Oreo y crema batida.</p>
+                    <strong>$9.000</strong>
+                    <button onclick="agregarProducto('Vienés de Oreo', 9000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- CHOCO VIENÉS -->
+                <article class="producto">
+                    <div class="producto-imagen">🍫</div>
+                    <h3>Choco Vienés</h3>
+                    <p>Latte con galletitas Chocolinas, dulce de leche y crema batida.</p>
+                    <strong>$9.000</strong>
+                    <button onclick="agregarProducto('Choco vienés', 9000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- IRLANDÉS -->
+                <article class="producto">
+                    <div class="producto-imagen">☕</div>
+                    <h3>Irlandés</h3>
+                    <p>Café caliente con shot de whisky y suave crema batida.</p>
+                    <strong>$8.000</strong>
+                    <button onclick="agregarProducto('Café Irlandés', 8000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =========================
+             ESPECIALIDADES FRÍAS
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>CAFÉ DE ESPECIALIDAD</span>
+                <h2>Especialidades Frías</h2>
+                <p>Opciones refrescantes a base de café para cualquier momento del día.</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- ICE LATTE -->
+                <article class="producto">
+                    <div class="producto-imagen">🧊</div>
+                    <h3>Ice Latte</h3>
+                    <p>Espresso con leche fría y cubos de hielo.</p>
+                    <strong>$6.400</strong>
+                    <button onclick="agregarProducto('Ice latte', 6400)">🛒 Agregar al carrito</button>
+                </article>
+
+                <!-- CAPUCCINO FRÍO -->
+                <article class="producto">
+                    <div class="producto-imagen">🧊</div>
+                    <h3>Capuccino Frío</h3>
+                    <p>Espresso, leche batida con hielo y espuma fría de leche.</p>
+                    <strong>$6.500</strong>
+                    <button onclick="agregarProducto('Capuccino frío', 6500)">🛒 Agregar al carrito</button>
+                </article>
+
+                <!-- FRAPPÉ -->
+                <article class="producto">
+                    <div class="producto-imagen">🥤</div>
+                    <h3>Frappé</h3>
+                    <p>Café granizado con helado, leche, crema batida y sabor a elección.</p>
+                    <strong>$14.000</strong>
+                    <button onclick="agregarProducto('Frappé', 14000)">🛒 Agregar al carrito</button>
+                </article>
+
+                <!-- AFFOGATO -->
+                <article class="producto">
+                    <div class="producto-imagen">🍨</div>
+                    <h3>Affogato</h3>
+                    <p>Shot de espresso caliente servido sobre una bocha de helado.</p>
+                    <strong>$13.600</strong>
+                    <button onclick="agregarProducto('Affogato', 13600)">🛒 Agregar al carrito</button>
+                </article>
+
+                <!-- ESPRESSO TONIC -->
+                <article class="producto">
+                    <div class="producto-imagen-foto foto-espresso-tonic">
+                        <img src="img/esspreso tonic.jpeg" alt="Espresso Tonic">
+                    </div>
+                    <h3>Espresso Tonic</h3>
+                    <p>Espresso doble con agua tónica, hielo y rodaja de cítrico.</p>
+                    <strong>$11.000</strong>
+                    <button onclick="agregarProducto('Espresso Tonic', 11000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- ESPRESSO ORANGE -->
+                <article class="producto">
+                    <div class="producto-imagen">🍊</div>
+                    <h3>Espresso Orange</h3>
+                    <p>Inesperada y deliciosa mezcla de espresso con jugo de naranja.</p>
+                    <strong>$11.000</strong>
+                    <button onclick="agregarProducto('Espresso Orange', 11000)">🛒 Agregar al carrito</button>
+                </article>
+
+                <!-- LATTE NUTELLA FRÍO -->
+                <article class="producto">
+                    <div class="producto-imagen">🍫</div>
+                    <h3>Latte Nutella Frío</h3>
+                    <p>Latte helado batido con abundante Nutella.</p>
+                    <strong>$11.000</strong>
+                    <button onclick="agregarProducto('Latte Nutella frío', 11000)">🛒 Agregar al carrito</button>
+                </article>
+
+                <!-- LATTE CARAMELO FRÍO -->
+                <article class="producto">
+                    <div class="producto-imagen">🍮</div>
+                    <h3>Latte Caramelo Frío</h3>
+                    <p>Latte frío saborizado con almíbar de caramelo.</p>
+                    <strong>$7.800</strong>
+                    <button onclick="agregarProducto('Latte caramelo frío', 7800)">🛒 Agregar al carrito</button>
+                </article>
+
+                <!-- LATTE DULCE DE LECHE FRÍO -->
+                <article class="producto">
+                    <div class="producto-imagen">🥛</div>
+                    <h3>Latte Dulce de Leche Frío</h3>
+                    <p>Latte frío cremado con dulce de leche.</p>
+                    <strong>$7.800</strong>
+                    <button onclick="agregarProducto('Latte dulce de leche frío', 7800)">🛒 Agregar al carrito</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =========================
+             OTRAS INFUSIONES
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>INFUSIONES & BEBIDAS</span>
+                <h2>Otras Opciones</h2>
+                <p>Para quienes prefieren alternativas distintas al café.</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- TÉ / MATECOCIDO -->
+                <article class="producto">
+                    <div class="producto-imagen">🍵</div>
+                    <h3>Té / Matecocido</h3>
+                    <p>Variedad de saquitos y tés en hebras.</p>
+                    <strong>$4.200</strong>
+                    <button onclick="agregarProducto('Té / Matecocido', 4200)">🛒 Agregar al carrito</button>
+                </article>
+
+                <!-- SUBMARINO -->
+                <article class="producto">
+                    <div class="producto-imagen">🥛</div>
+                    <h3>Submarino</h3>
+                    <p>Barra de chocolate artesanal derretida en leche caliente.</p>
+
+                    <div class="variantes">
+                        <div class="variante-item">
+                            <span>Jarrón — <strong>$4.000</strong></span>
+                            <button onclick="agregarProducto('Submarino - Jarrón', 4000)">🛒 Agregar</button>
+                        </div>
+                        <div class="variante-item">
+                            <span>Tazón — <strong>$4.500</strong></span>
+                            <button onclick="agregarProducto('Submarino - Tazón', 4500)">🛒 Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CHOCOLATADA -->
+                <article class="producto">
+                    <div class="producto-imagen">🍫</div>
+                    <h3>Chocolatada</h3>
+                    <p>Leche con cacao dulce, fría o caliente.</p>
+
+                    <div class="variantes">
+                        <div class="variante-item">
+                            <span>Jarrón — <strong>$4.000</strong></span>
+                            <button onclick="agregarProducto('Chocolatada - Jarrón', 4000)">🛒 Agregar</button>
+                        </div>
+                        <div class="variante-item">
+                            <span>Tazón — <strong>$4.500</strong></span>
+                            <button onclick="agregarProducto('Chocolatada - Tazón', 4500)">🛒 Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- LICUADO CLÁSICO -->
+                <article class="producto">
+                    <div class="producto-imagen">🍌</div>
+                    <h3>Licuado Clásico</h3>
+                    <p>Elaborado en el momento: Banana, Frutilla o Durazno.</p>
+                    <strong>$7.500</strong>
+                    <button onclick="agregarProducto('Licuado Clásico', 7500)">🛒 Agregar al carrito</button>
+                </article>
+
+                <!-- LICUADO DE FRUTOS ROJOS -->
+                <article class="producto">
+                    <div class="producto-imagen">🫐</div>
+                    <h3>Licuado de Frutos Rojos</h3>
+                    <p>Mix de frutos rojos seleccionados con agua o leche.</p>
+                    <strong>$8.500</strong>
+                    <button onclick="agregarProducto('Licuado de frutos rojos', 8500)">🛒 Agregar al carrito</button>
+                </article>
+
+                <!-- SMOOTHIE -->
+                <article class="producto">
+                    <div class="producto-imagen">🍓</div>
+                    <h3>Smoothie</h3>
+                    <p>Mix helado de frutas de estación batidas.</p>
+                    <strong>$7.800</strong>
+                    <button onclick="agregarProducto('Smoothie', 7800)">🛒 Agregar al carrito</button>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================
+         BOTÓN FLOTANTE Y CARRITO
+    ========================== -->
+    <button id="abrirCarrito" class="cart-float">
+        🛒 <span id="cantidadProductos">0</span>
+    </button>
+
+    <aside id="carrito" class="carrito">
+        <div class="carrito-header">
+            <div>
+                <span class="eyebrow">PEDIDO</span>
+                <h2>Mi Carrito</h2>
+            </div>
+            <button id="cerrarCarrito" class="icon-button">✕</button>
+        </div>
+
+        <div id="listaCarrito" class="lista-carrito"></div>
+
+        <div id="carritoVacio" class="carrito-empty">
+            <span>🛒</span>
+            <p>Tu carrito está vacío.</p>
+        </div>
+
+        <div class="carrito-footer">
+            <div class="total-row">
+                <span>Total</span>
+                <strong id="total">$0</strong>
+            </div>
+            <button id="enviarWhatsapp" class="btn whatsapp-button">
+                Finalizar pedido por WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+    <script src="carrito.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

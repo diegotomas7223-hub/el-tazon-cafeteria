@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Tazón | Cafetería</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+    <header id="header">
+        <nav class="navbar">
+            <a class="logo" href="El tazon.html">☕ El Tazón</a>
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+            </ul>
+
+            <a href="#reserva" class="btn btn-nav">Reservar</a>
+        </nav>
+    </header>
+
+    <!-- =========================
+         CONTENIDO PRINCIPAL
+    ========================== -->
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="hero-content reveal">
+                <span class="eyebrow">CAFETERÍA · DESAYUNOS · ALMUERZOS</span>
+                <h1>El Tazón</h1>
+                <p>Café que abraza, momentos que quedan.</p>
+                <a href="#menu" class="btn">Conocer Menú</a>
+            </div>
+        </section>
+
+        <!-- MENÚ DE CATEGORÍAS -->
+        <section class="section" id="menu">
+            <div class="section-heading reveal">
+                <span>ELIGÍ TU OPCIÓN</span>
+                <h2>Nuestro Menú</h2>
+                <p>Entrá a una categoría y agregá productos al carrito.</p>
+            </div>
+
+            <div class="menu-container">
+                <a href="combos.html" class="card reveal">
+                    <div class="category-icon">🥐</div>
+                    <div class="card-content">
+                        <h3>Combos</h3>
+                        <p>Recomendados, desayunos y combos para compartir.</p>
+                    </div>
+                </a>
+
+                <a href="cafes.html" class="card reveal">
+                    <div class="category-icon">☕</div>
+                    <div class="card-content">
+                        <h3>Cafés</h3>
+                        <p>Espresso, Latte, Cappuccino y más.</p>
+                    </div>
+                </a>
+
+                <a href="dulces.html" class="card reveal">
+                    <div class="category-icon">🍰</div>
+                    <div class="card-content">
+                        <h3>Dulces</h3>
+                        <p>Tortas, cookies y postres.</p>
+                    </div>
+                </a>
+
+                <a href="salados.html" class="card reveal">
+                    <div class="category-icon">🥪</div>
+                    <div class="card-content">
+                        <h3>Salados</h3>
+                        <p>Tostados, sandwiches y opciones saladas.</p>
+                    </div>
+                </a>
+
+                <a href="almuerzo.html" class="card reveal">
+                    <div class="category-icon">🍽️</div>
+                    <div class="card-content">
+                        <h3>Almuerzo</h3>
+                        <p>Platos caseros del día.</p>
+                    </div>
+                </a>
+
+                <a href="bebidas.html" class="card reveal">
+                    <div class="category-icon">🥤</div>
+                    <div class="card-content">
+                        <h3>Bebidas</h3>
+                        <p>Jugos, licuados y gaseosas.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- NOSOTROS Y REDES SOCIALES -->
+        <section class="section nosotros" id="nosotros">
+            <div class="about-visual reveal">
+                <div class="carrusel-nosotros">
+                    <img src="img/local del tazon.jpeg" class="slide active" alt="El Tazón - Local">
+                    <img src="img/img2.jpeg" class="slide" alt="El Tazón - Café y Comida">
+                    <img src="img/img3.jpeg" class="slide" alt="El Tazón - Ambiente">
+                    <img src="img/local.jpeg" class="slide" alt="El Tazón - Ambiente">
+
+                    <div class="carrusel-puntos">
+                        <span class="punto active" onclick="cambiarSlide(0)"></span>
+                        <span class="punto" onclick="cambiarSlide(1)"></span>
+                        <span class="punto" onclick="cambiarSlide(2)"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-text reveal">
+                <span class="eyebrow">SOBRE NOSOTROS</span>
+                <h2>Somos El Tazón</h2>
+                <p>Todo comenzó con un sueño: crear un lugar donde la gente quiera volver.
+
+El Tazón nació de la pasión por el cafe, la pastelería y del deseo de compartir buenos momentos alrededor de una mesa. Creamos un espacio donde disfrutar de un buen café, algo rico y, sobre todo, sentirse como en casa.
+
+Cuidamos cada detalle, desde la calidad de nuestros productos hasta la atención que brindamos, porque creemos que son esas pequeñas cosas las que hacen que una experiencia sea especial.
+
+Hoy seguimos creciendo, pero mantenemos intacta nuestra esencia: hacer las cosas con dedicación, cariño y pasión, para que cada visita a El Tazón se convierta en un momento para disfrutar y querer repetir.</p>
+            </div>
+
+            <div class="nosotros-redes">
+                <span class="redes-titulo">Encontranos en redes:</span>
+
+                <div class="redes-grid">
+                    <a href="https://www.tiktok.com/@eltazon0" target="_blank" rel="noopener" class="card-red tiktok">
+                        <div class="red-icon"><i class="fa-brands fa-tiktok"></i></div>
+                        <div class="red-info">
+                            <small>TikTok</small>
+                            <strong>@eltazon0</strong>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/eltazon.cafeteria/?hl=es" target="_blank" rel="noopener" class="card-red instagram">
+                        <div class="red-icon"><i class="fa-brands fa-instagram"></i></div>
+                        <div class="red-info">
+                            <small>Instagram</small>
+                            <strong>@eltazon.cafeteria</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESEÑAS -->
+        <section class="section" id="resenas">
+            <div class="section-heading reveal">
+                <span>OPINIONES</span>
+                <h2>Lo que dicen nuestros clientes</h2>
+            </div>
+
+            <div class="resenas-container">
+                <article class="review reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>“Super recomendable, siempre elijo El Tazon, mi lugar favorito para mi momento favorito que es la merienda ♡ todo exquisito, la atención excelente.”</p>
+                    <h4>Emiliana</h4>
+                </article>
+
+                <article class="review reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>“¡Es un hermoso lugar para regalarse y pasar momento de disfrute! La atención es impecable y súper cálida, el ambiente te desconecta por completo del estrés diario y la comida es de otro planeta. Las porciones son enormes, todo es súper fresco y casero, y los precios son baratísimos para la calidad que ofrecen. Un rincón ideal en el centro para ir a mimarse! .”</p>
+                    <h4>Lucas</h4>
+                </article>
+
+                <article class="review reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>“Muy buena la atención y el personal muy amable la verdad q recomiendo el lugar, Volvería una y mil veces.”</p>
+                    <h4>Sofía</h4>
+                </article>
+            </div>
+
+            <div class="review-link reveal">
+                <p>¿Querés dejar tu propia reseña?</p>
+                <a class="btn btn-outline" href="https://www.google.com/maps/place/El+taz%C3%B3n+cafeteria/@-31.4145801,-64.1865505,17z/data=!3m1!4b1!4m6!3m5!1s0x9432a3184e9d2007:0x8d8064537d46e959!8m2!3d-31.4145847!4d-64.1839756!16s%2Fg%2F11ylm9qmls?entry=ttu&g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ir a Google Maps</a>
+            </div>
+        </section>
+
+        <!-- RESERVAS -->
+        <section class="section" id="reserva">
+            <div class="reserva-box reveal">
+                <span class="eyebrow">RESERVA</span>
+                <h2>Reservá tu lugar en El Tazón</h2>
+                <p>Contactanos para consultar disponibilidad y hacer tu reserva.</p>
+                <a class="btn" href="https://wa.me/3512543341?text=Hola%20El%20Taz%C3%B3n%2C%20quiero%20hacer%20una%20reserva." target="_blank" rel="noopener">Reservar por WhatsApp</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer>
+        <div>❤️ Hecho con amor</div>
+        <div>📍 Ambientes acogedor</div>
+    </footer>
+
+    <!-- =========================
+         BOTÓN FLOTANTE Y CARRITO
+    ========================== -->
+    <button id="abrirCarrito" class="cart-float">
+        🛒 <span id="cantidadProductos">0</span>
+    </button>
+
+    <aside class="carrito" id="carrito">
+        <div class="carrito-header">
+            <div>
+                <span class="eyebrow">PEDIDO</span>
+                <h2>Mi carrito</h2>
+            </div>
+            <button id="cerrarCarrito" class="icon-button">✕</button>
+        </div>
+
+        <div id="listaCarrito" class="lista-carrito"></div>
+
+        <div id="carritoVacio" class="carrito-empty">
+            <span>🛒</span>
+            <p>Tu carrito está vacío.</p>
+        </div>
+
+        <div class="carrito-footer">
+            <div class="total-row">
+                <span>Total</span>
+                <strong id="total">$0</strong>
+            </div>
+            <button id="enviarWhatsapp" class="btn whatsapp-button">Finalizar pedido por WhatsApp</button>
+        </div>
+    </aside>
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+    <script src="carrito.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

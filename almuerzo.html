@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almuerzo | El Tazón</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+    <header id="header">
+        <nav class="navbar">
+            <a class="logo" href="index.html">☕ El Tazón</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#menu">Menú</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#resenas">Reseñas</a></li>
+                <li><a href="index.html#reservas">Reserva</a></li>
+            </ul>
+
+            <a href="index.html#reservar" class="btn btn-nav">Reservar</a>
+        </nav>
+    </header>
+
+    <!-- =========================
+         CONTENIDO PRINCIPAL
+    ========================== -->
+    <main class="catalogo-page">
+
+        <div class="catalogo-header">
+            <a class="btn btn-outline" href="index.html#menu">← Volver al Menú</a>
+            <span class="eyebrow">EL TAZÓN</span>
+            <h1>Almuerzos & Promos</h1>
+            <p>Opciones saladas y minutas preparadas en el momento. <em>(Disponible hasta las 16 hs)</em></p>
+        </div>
+
+        <!-- =========================
+             SECCIÓN PIZZAS
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>PIZZAS</span>
+                <h2>Pizzas Artesanales</h2>
+                <p>Elegí la variedad y el tamaño ideal para compartir.</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- MUZZARELLA -->
+                <article class="producto">
+                    <div class="producto-imagen">🍕</div>
+                    <h3>Pizza Muzzarella</h3>
+                    <p>Salsa de tomate, muzzarella y orégano.</p>
+
+                    <div class="selector-infusion">
+                        <label for="tamano-muzza">Tamaño:</label>
+                        <select id="tamano-muzza" class="select-infusion">
+                            <option value="4 porciones|9500">4 porciones — $9.500</option>
+                            <option value="8 porciones|18000">8 porciones — $18.000</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarProductoDinamico('Pizza Muzzarella', 'tamano-muzza')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- ESPECIAL -->
+                <article class="producto">
+                    <div class="producto-imagen">🍕</div>
+                    <h3>Pizza Especial</h3>
+                    <p>Muzzarella, jamón, morrones y aceitunas.</p>
+
+                    <div class="selector-infusion">
+                        <label for="tamano-especial">Tamaño:</label>
+                        <select id="tamano-especial" class="select-infusion">
+                            <option value="4 porciones|11500">4 porciones — $11.500</option>
+                            <option value="8 porciones|22000">8 porciones — $22.000</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarProductoDinamico('Pizza Especial', 'tamano-especial')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- RÚCULA -->
+                <article class="producto">
+                    <div class="producto-imagen">🍕</div>
+                    <h3>Pizza de Rúcula</h3>
+                    <p>Muzzarella, abundante rúcula fresca y queso parmesano.</p>
+
+                    <div class="selector-infusion">
+                        <label for="tamano-rucula">Tamaño:</label>
+                        <select id="tamano-rucula" class="select-infusion">
+                            <option value="4 porciones|12000">4 porciones — $12.000</option>
+                            <option value="8 porciones|22500">8 porciones — $22.500</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarProductoDinamico('Pizza Rúcula', 'tamano-rucula')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- CON HUEVO -->
+                <article class="producto">
+                    <div class="producto-imagen">🍕</div>
+                    <h3>Pizza con Huevo</h3>
+                    <p>Muzzarella, jamón y huevo picado.</p>
+
+                    <div class="selector-infusion">
+                        <label for="tamano-huevo">Tamaño:</label>
+                        <select id="tamano-huevo" class="select-infusion">
+                            <option value="4 porciones|12000">4 porciones — $12.000</option>
+                            <option value="8 porciones|22500">8 porciones — $22.500</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarProductoDinamico('Pizza con Huevo', 'tamano-huevo')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =========================
+             LOMOS, HAMBURGUESAS Y WRAPS
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>MINUTAS</span>
+                <h2>Lomos, Hamburguesas & Wraps</h2>
+                <p>Acompañados de papas fritas o nachos.</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- LOMO COMPLETO -->
+                <article class="producto especial">
+                    <div class="producto-imagen">🥩</div>
+                    <h3>Lomo Completo</h3>
+                    <p>Pan ciabatta, lechuga, tomate, carne, queso, jamón, huevo, papas fritas y mayonesa casera.</p>
+                    <strong>$16.500</strong>
+                    <button onclick="agregarProducto('Lomo Completo (con papas)', 16500)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- HAMBURGUESA -->
+                <article class="producto">
+                    <div class="producto-imagen">🍔</div>
+                    <h3>Hamburguesa</h3>
+                    <p>Pan de hamburguesa, medallón, cheddar, tomate, lechuga y papas fritas.</p>
+                    <strong>$13.000</strong>
+                    <button onclick="agregarProducto('Hamburguesa con cheddar y papas', 13000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- WRAPS -->
+                <article class="producto">
+                    <div class="producto-imagen">🌯</div>
+                    <h3>Wraps</h3>
+                    <p>Acompañados con porción de nachos.</p>
+
+                    <div class="selector-infusion">
+                        <label for="tipo-wrap">Sabor:</label>
+                        <select id="tipo-wrap" class="select-infusion">
+                            <option value="De Carne (Ternera, muzzarella y salteado)|12500">Carne — $12.500</option>
+                            <option value="De Pollo (Pollo, zanahoria, rúcula, tomate, q. crema)|11500">Pollo — $11.500</option>
+                            <option value="Vegetariano (Hummus, tybo, verduras, choclo)|11000">Vegetariano — $11.000</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarProductoDinamico('Wrap', 'tipo-wrap')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =========================
+             EMPANADAS, TARTAS Y ENSALADAS
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>OPCIONES INDIVIDUALES</span>
+                <h2>Empanadas, Tartas & Ensaladas</h2>
+                <p>Comidas ricas y al instante.</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- EMPANADAS -->
+                <article class="producto reveal visible">
+                    <div class="producto-imagen-foto foto-empanada">
+                        <img src="img/emapadas.jpeg" alt="Empanada">
+                    </div>
+                    <h3>Empanadas</h3>
+                    <p>Árabe, Criolla salada o Jamón y queso.</p>
+
+                    <div class="selector-infusion">
+                        <label for="gusto-empanada">Gusto:</label>
+                        <select id="gusto-empanada" class="select-infusion">
+                            <option value="Árabe">Árabe</option>
+                            <option value="Criolla salada">Criolla salada</option>
+                            <option value="Jamón y queso">Jamón y queso</option>
+                        </select>
+                    </div>
+
+                    <div class="selector-infusion">
+                        <label for="cantidad-empanada">Cantidad:</label>
+                        <select id="cantidad-empanada" class="select-infusion">
+                            <option value="Unidad|3500">1 Unidad — $3.500</option>
+                            <option value="6 Unidades|19000">6 Unidades — $19.000</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarEmpanadas('gusto-empanada', 'cantidad-empanada')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- TARTAS -->
+                <article class="producto">
+                    <div class="producto-imagen">🥧</div>
+                    <h3>Tartas Individuales</h3>
+                    <p>Elegí tu sabor preferido:</p>
+
+                    <div class="selector-infusion">
+                        <label for="gusto-tarta">Sabor:</label>
+                        <select id="gusto-tarta" class="select-infusion">
+                            <option value="Jamón y queso">Jamón y queso</option>
+                            <option value="Choclo y queso">Choclo y queso</option>
+                        </select>
+                    </div>
+
+                    <strong>$7.500</strong>
+
+                    <button onclick="agregarTarta('gusto-tarta', 7500)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- ENSALADAS -->
+                <article class="producto">
+                    <div class="producto-imagen">🥗</div>
+                    <h3>Ensaladas</h3>
+                    <p>Opciones frescas del día.</p>
+
+                    <div class="selector-infusion">
+                        <label for="tipo-ensalada">Opción:</label>
+                        <select id="tipo-ensalada" class="select-infusion">
+                            <option value="Del día|6000">Ensalada del día — $6.000</option>
+                            <option value="César|8500">Ensalada César — $8.500</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarProductoDinamico('Ensalada', 'tipo-ensalada')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- MENÚ DIARIO -->
+                <article class="producto reveal visible">
+                    <div class="producto-imagen-foto foto-menu-diario">
+                        <img src="img/menu del dia .jpeg" alt="Menú Diario">
+                    </div>
+                    <h3>Menú Diario</h3>
+                    <p>Plato principal del día + bebida + postre o café.</p>
+                    <div class="producto-precio">$17.700</div>
+                    <button type="button" onclick="agregarProducto('Menú Diario', 17700)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =========================
+             PROMOS ALMUERZO
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>PROMOS</span>
+                <h2>Promos Almuerzo</h2>
+                <p>Combos con precios especiales para aprovechar.</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- PROMO 2 EMPANADAS + GASEOSA -->
+                <article class="producto">
+                    <div class="producto-imagen">🥤</div>
+                    <h3>Promo 2 Empanadas + Gaseosa</h3>
+                    <p>2 Empanadas a elección + gaseosa 350 cc.</p>
+
+                    <div class="selector-infusion">
+                        <label for="empanadas-promo">Gustos empanadas:</label>
+                        <select id="empanadas-promo" class="select-infusion">
+                            <option value="2 Árabes">2 Árabes</option>
+                            <option value="2 Criollas">2 Criollas saladas</option>
+                            <option value="2 Jamón y queso">2 Jamón y queso</option>
+                            <option value="1 Árabe y 1 Criolla">1 Árabe + 1 Criolla</option>
+                            <option value="1 Jamón/Queso y 1 Árabe">1 Jamón y Queso + 1 Árabe</option>
+                            <option value="1 Jamón/Queso y 1 Criolla">1 Jamón y Queso + 1 Criolla</option>
+                        </select>
+                    </div>
+
+                    <strong>$11.000</strong>
+
+                    <button onclick="agregarPromoEmpanadas('empanadas-promo', 11000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- PROMO TARTA + ENSALADA + GASEOSA -->
+                <article class="producto">
+                    <div class="producto-imagen">🥗</div>
+                    <h3>Promo Tarta + Ensalada + Gaseosa</h3>
+                    <p>Tarta individual + ensalada + gaseosa.</p>
+
+                    <div class="selector-infusion">
+                        <label for="tarta-promo">Gusto de tarta:</label>
+                        <select id="tarta-promo" class="select-infusion">
+                            <option value="Jamón y queso">Tarta Jamón y Queso</option>
+                            <option value="Choclo y queso">Tarta Choclo y Queso</option>
+                        </select>
+                    </div>
+
+                    <strong>$16.500</strong>
+
+                    <button onclick="agregarPromoTarta('tarta-promo', 16500)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- PROMO MUZZARELLA + GASEOSA 1,25L -->
+                <article class="producto">
+                    <div class="producto-imagen">🍕</div>
+                    <h3>Promo Muzzarella + Gaseosa</h3>
+                    <p>Pizza Muzzarella grande (8 porciones) + Gaseosa 1,25 L.</p>
+                    <strong>$27.000</strong>
+                    <button onclick="agregarProducto('Promo Muzza + Gaseosa 1.25L', 27000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- PROMO MUZZARELLA + CERVEZA 1L -->
+                <article class="producto">
+                    <div class="producto-imagen">🍺</div>
+                    <h3>Promo Muzzarella + Cerveza</h3>
+                    <p>Pizza Muzzarella grande (8 porciones) + Cerveza 1 L.</p>
+                    <strong>$30.500</strong>
+                    <button onclick="agregarProducto('Promo Muzza + Cerveza 1L', 30500)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- PROMO 2 HAMBURGUESAS -->
+                <article class="producto">
+                    <div class="producto-imagen">🍔</div>
+                    <h3>Promo 2 Hamburguesas Cheddar</h3>
+                    <p>2 Hamburguesas completas con cheddar y papas fritas.</p>
+                    <strong>$24.500</strong>
+                    <button onclick="agregarProducto('Promo 2 Hamburguesas Cheddar', 24500)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- PROMO 2 LOMOS -->
+                <article class="producto">
+                    <div class="producto-imagen">🥩</div>
+                    <h3>Promo 2 Lomos Completos</h3>
+                    <p>2 Lomos completos con papas fritas.</p>
+                    <strong>$31.500</strong>
+                    <button onclick="agregarProducto('Promo 2 Lomos Completos', 31500)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================
+         BOTÓN FLOTANTE Y CARRITO
+    ========================== -->
+    <button id="abrirCarrito" class="cart-float">
+        🛒 <span id="cantidadProductos">0</span>
+    </button>
+
+    <aside id="carrito" class="carrito">
+        <div class="carrito-header">
+            <div>
+                <span class="eyebrow">PEDIDO</span>
+                <h2>Mi Carrito</h2>
+            </div>
+            <button id="cerrarCarrito" class="icon-button">✕</button>
+        </div>
+
+        <div id="listaCarrito" class="lista-carrito"></div>
+
+        <div id="carritoVacio" class="carrito-empty">
+            <span>🛒</span>
+            <p>Tu carrito está vacío.</p>
+        </div>
+
+        <div class="carrito-footer">
+            <div class="total-row">
+                <span>Total</span>
+                <strong id="total">$0</strong>
+            </div>
+            <button id="enviarWhatsapp" class="btn whatsapp-button">
+                Finalizar pedido por WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+    <script src="carrito.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

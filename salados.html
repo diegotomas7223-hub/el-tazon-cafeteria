@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salados | El Tazón</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+    <header id="header">
+        <nav class="navbar">
+            <a class="logo" href="index.html">☕ El Tazón</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#menu">Menú</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#resenas">Reseñas</a></li>
+                <li><a href="index.html#reserva">Reserva</a></li>
+            </ul>
+
+            <a href="index.html#reserva" class="btn btn-nav">Reservar</a>
+        </nav>
+    </header>
+
+    <!-- =========================
+         CONTENIDO PRINCIPAL
+    ========================== -->
+    <main class="catalogo-page">
+
+        <div class="catalogo-header">
+            <a class="btn btn-outline" href="index.html#menu">← Volver al Menú</a>
+            <span class="eyebrow">EL TAZÓN</span>
+            <h1>Opciones Saladas & Panadería</h1>
+            <p>Elegí tus sándwiches, tostados y opciones saladas favoritas para acompañar tu día.</p>
+        </div>
+
+        <!-- =========================
+             SECCIÓN SALADOS & SÁNDWICHES
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>SALADOS</span>
+                <h2>Sándwiches & Tostados</h2>
+                <p>Opciones frescas preparadas con la mejor calidad.</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- TOSTADO DE MIGA -->
+                <article class="producto">
+                    <div class="producto-imagen">🥪</div>
+                    <h3>Tostado de Miga</h3>
+                    <p>Jamón y queso.</p>
+                    <strong>$9.000</strong>
+                    <button onclick="agregarProducto('Tostado de Miga (Jamón y queso)', 9000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- TOSTADO DE PAN ÁRABE -->
+                <article class="producto">
+                    <div class="producto-imagen">🥙</div>
+                    <h3>Tostado de Pan Árabe</h3>
+                    <p>Jamón, queso, lechuga y tomate.</p>
+                    <strong>$12.000</strong>
+                    <button onclick="agregarProducto('Tostado Árabe (Jamón, queso, lechuga, tomate)', 12000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- TOSTÓN CON PALTA Y HUEVO -->
+                <article class="producto reveal visible">
+                    <div class="producto-imagen-foto">
+                        <img src="img/toston.jpeg" alt="Tostón con palta y huevo" class="foto-toston">
+                    </div>
+                    <h3>Tostón con Palta y Huevo</h3>
+                    <p>Pan de masa madre, queso crema, palta, huevo revuelto y cherrys.</p>
+                    <strong>$8.500</strong>
+                    <button onclick="agregarProducto('Tostón con palta y huevo', 8500)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- MAFALDA -->
+                <article class="producto">
+                    <div class="producto-imagen">🥐</div>
+                    <h3>Mafalda</h3>
+                    <p>Medialuna rellena de jamón y queso.</p>
+                    <strong>$5.000</strong>
+                    <button onclick="agregarProducto('Mafalda (Medialuna con J&Q)', 5000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- CIABATTA -->
+                <article class="producto especial">
+                    <div class="producto-imagen">🥖</div>
+                    <h3>Ciabatta</h3>
+                    <p>Elegí tu relleno preferido:</p>
+
+                    <div class="selector-infusion">
+                        <label for="variante-ciabatta">Relleno:</label>
+                        <select id="variante-ciabatta" class="select-infusion">
+                            <option value="Jamón y queso|9900">Jamón y queso (opc. lechuga/tomate) - $9.900</option>
+                            <option value="Bondiola, queso, rúcula y tomate|11000">Bondiola, queso, rúcula y tomate - $11.000</option>
+                            <option value="Palta, huevo, queso y tomate|11000">Palta, huevo, queso y tomate - $11.000</option>
+                            <option value="Pollo desmenuzado, queso crema, lechuga y tomate|12500">Pollo desmenuzado y queso crema - $12.500</option>
+                            <option value="Carne desmenuzada y verduras salteadas|13000">Carne desmenuzada y verduras - $13.000</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarProductoDinamico('Ciabatta', 'variante-ciabatta')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- CROISSANT RELLENA -->
+                <article class="producto reveal visible">
+                    <div class="producto-imagen-foto foto-croissant">
+                        <img src="img/croissan salado.jpeg" alt="Croissant Salado">
+                    </div>
+                    <h3>Croissant Rellena</h3>
+                    <p>Elegí la combinación de tu preferencia:</p>
+
+                    <div class="selector-infusion">
+                        <label for="variante-croissant">Relleno:</label>
+                        <select id="variante-croissant" class="select-infusion">
+                            <option value="Jamón y queso|6900">Jamón y queso - $6.900</option>
+                            <option value="Jamón crudo, queso, rúcula y tomate|9600">Jamón crudo, queso, rúcula y tomate - $9.600</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarProductoDinamico('Croissant Rellena', 'variante-croissant')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- SÁNDWICH FOCACCIA -->
+                <article class="producto especial">
+                    <div class="producto-imagen">🥪</div>
+                    <h3>Sándwich Focaccia</h3>
+                    <p>Jamón crudo, queso, pesto, rúcula y tomate. Acompañado de nachos y dip de pesto.</p>
+                    <strong>$13.000</strong>
+                    <button onclick="agregarProducto('Sándwich Focaccia', 13000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =========================
+             SECCIÓN PANADERÍA
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>PANADERÍA</span>
+                <h2>Panadería & Acompañamientos</h2>
+                <p>Opciones tradicionales horneadas día a día.</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- CRIOLLOS -->
+                <article class="producto">
+                    <div class="producto-imagen">🥐</div>
+                    <h3>Criollos</h3>
+                    <p>Porción clásica.</p>
+                    <strong>$1.500</strong>
+                    <button onclick="agregarProducto('Criollos', 1500)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- TOSTADAS -->
+                <article class="producto">
+                    <div class="producto-imagen">🍞</div>
+                    <h3>Tostadas</h3>
+                    <p>Elegí el tipo de pan:</p>
+
+                    <div class="selector-infusion">
+                        <label for="tipo-tostada">Pan:</label>
+                        <select id="tipo-tostada" class="select-infusion">
+                            <option value="Multicereal">Pan Multicereal</option>
+                            <option value="Pan de campo">Pan de Campo</option>
+                        </select>
+                    </div>
+
+                    <strong>$1.500</strong>
+
+                    <button onclick="agregarTostada('tipo-tostada', 1500)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- SCONS DE QUESO -->
+                <article class="producto">
+                    <div class="producto-imagen">🧀</div>
+                    <h3>Scons de Queso</h3>
+                    <p>Con trocitos de salame.</p>
+                    <strong>$3.000</strong>
+                    <button onclick="agregarProducto('Scons de queso con salame', 3000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- CRIOLLOS SIN TACC -->
+                <article class="producto">
+                    <div class="producto-imagen">🌾</div>
+                    <h3>Criollos sin TACC</h3>
+                    <p>Porción de 3 unidades libres de gluten.</p>
+                    <strong>$4.000</strong>
+                    <button onclick="agregarProducto('Criollos sin TACC (3 un.)', 4000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================
+         BOTÓN FLOTANTE Y CARRITO
+    ========================== -->
+    <button id="abrirCarrito" class="cart-float">
+        🛒 <span id="cantidadProductos">0</span>
+    </button>
+
+    <aside id="carrito" class="carrito">
+        <div class="carrito-header">
+            <div>
+                <span class="eyebrow">PEDIDO</span>
+                <h2>Mi Carrito</h2>
+            </div>
+            <button id="cerrarCarrito" class="icon-button">✕</button>
+        </div>
+
+        <div id="listaCarrito" class="lista-carrito"></div>
+
+        <div id="carritoVacio" class="carrito-empty">
+            <span>🛒</span>
+            <p>Tu carrito está vacío.</p>
+        </div>
+
+        <div class="carrito-footer">
+            <div class="total-row">
+                <span>Total</span>
+                <strong id="total">$0</strong>
+            </div>
+            <button id="enviarWhatsapp" class="btn whatsapp-button">
+                Finalizar pedido por WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+    <script src="carrito.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

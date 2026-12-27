@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bebidas | El Tazón</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+    <header id="header">
+        <nav class="navbar">
+            <a class="logo" href="index.html">☕ El Tazón</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#menu">Menú</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#resenas">Reseñas</a></li>
+                <li><a href="index.html#reserva">Reserva</a></li>
+            </ul>
+
+            <a href="index.html#reserva" class="btn btn-nav">Reservar</a>
+        </nav>
+    </header>
+
+    <!-- =========================
+         CONTENIDO PRINCIPAL
+    ========================== -->
+    <main class="catalogo-page">
+
+        <div class="catalogo-header">
+            <a class="btn btn-outline" href="index.html#menu">← Volver al Menú</a>
+            <span class="eyebrow">EL TAZÓN</span>
+            <h1>Bebidas</h1>
+            <p>Refrescos, jugos naturales, aguas y cervezas para acompañar tu pedido.</p>
+        </div>
+
+        <!-- =========================
+             AGUAS Y JUGOS
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>SIN ALCOHOL</span>
+                <h2>Aguas & Jugos Naturales</h2>
+                <p>Opciones frescas y naturales.</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- AGUA SIN GAS -->
+                <article class="producto">
+                    <div class="producto-imagen">💧</div>
+                    <h3>Agua</h3>
+                    <p>Agua mineral sin gas.</p>
+                    <strong>$5.000</strong>
+                    <button onclick="agregarProducto('Agua sin gas', 5000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- AGUA CON GAS -->
+                <article class="producto">
+                    <div class="producto-imagen">🫧</div>
+                    <h3>Agua con Gas</h3>
+                    <p>Agua mineral con gas.</p>
+                    <strong>$5.000</strong>
+                    <button onclick="agregarProducto('Agua con gas', 5000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- AGUA SABORIZADA -->
+                <article class="producto">
+                    <div class="producto-imagen">🍊</div>
+                    <h3>Agua Saborizada</h3>
+                    <p>Línea Levité / Aquarius según disponibilidad.</p>
+                    <strong>$5.000</strong>
+                    <button onclick="agregarProducto('Agua Saborizada', 5000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- JUGO DE NARANJA -->
+                <article class="producto especial">
+                    <div class="producto-imagen">🍊</div>
+                    <h3>Jugo de Naranja</h3>
+                    <p>Exprimido natural en el momento.</p>
+                    <strong>$5.000</strong>
+                    <button onclick="agregarProducto('Jugo de Naranja Exprimido', 5000)">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =========================
+             LIMONADAS
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>CASERAS</span>
+                <h2>Limonadas</h2>
+                <p>Preparadas al instante en vaso o jarra para compartir.</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- LIMONADA CON MENTA Y JENGIBRE -->
+                <article class="producto">
+                    <div class="producto-imagen">🍋</div>
+                    <h3>Limonada con Menta y Jengibre</h3>
+                    <p>Limón fresco, hojas de menta y un toque de jengibre.</p>
+
+                    <div class="selector-infusion">
+                        <label for="presentacion-limonada-menta">Presentación:</label>
+                        <select id="presentacion-limonada-menta" class="select-infusion">
+                            <option value="Vaso|3700">Vaso — $3.700</option>
+                            <option value="Jarra|7500">Jarra — $7.500</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarProductoDinamico('Limonada Menta y Jengibre', 'presentacion-limonada-menta')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- LIMONADA CON FRUTOS ROJOS -->
+                <article class="producto">
+                    <div class="producto-imagen">🍓</div>
+                    <h3>Limonada con Frutos Rojos</h3>
+                    <p>Limón fresco infusionado con mix de frutos rojos.</p>
+
+                    <div class="selector-infusion">
+                        <label for="presentacion-limonada-rojos">Presentación:</label>
+                        <select id="presentacion-limonada-rojos" class="select-infusion">
+                            <option value="Vaso|4000">Vaso — $4.000</option>
+                            <option value="Jarra|7900">Jarra — $7.900</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarProductoDinamico('Limonada Frutos Rojos', 'presentacion-limonada-rojos')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =========================
+             GASEOSAS Y CERVEZAS
+        ========================== -->
+        <section class="categoria-menu">
+            <div class="section-heading">
+                <span>BEBIDAS</span>
+                <h2>Gaseosas & Cervezas</h2>
+                <p>Elegí la presentación de tu preferencia.</p>
+            </div>
+
+            <div class="productos">
+
+                <!-- GASEOSA -->
+                <article class="producto">
+                    <div class="producto-imagen">🥤</div>
+                    <h3>Gaseosa</h3>
+                    <p>Línea Coca-Cola.</p>
+
+                    <div class="selector-infusion">
+                        <label for="tamano-gaseosa">Tamaño:</label>
+                        <select id="tamano-gaseosa" class="select-infusion">
+                            <option value="350 ml|5000">350 ml — $5.000</option>
+                            <option value="1,25 L|10000">1,25 L — $10.000</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarProductoDinamico('Gaseosa', 'tamano-gaseosa')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+                <!-- CERVEZA -->
+                <article class="producto">
+                    <div class="producto-imagen">🍺</div>
+                    <h3>Cerveza</h3>
+                    <p>Cerveza bien fría.</p>
+
+                    <div class="selector-infusion">
+                        <label for="presentacion-cerveza">Presentación:</label>
+                        <select id="presentacion-cerveza" class="select-infusion">
+                            <option value="Lata|6000">Lata — $6.000</option>
+                            <option value="Litro|13500">Botella 1 L — $13.500</option>
+                        </select>
+                    </div>
+
+                    <button onclick="agregarProductoDinamico('Cerveza', 'presentacion-cerveza')">
+                        🛒 Agregar al carrito
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================
+         BOTÓN FLOTANTE Y CARRITO
+    ========================== -->
+    <button id="abrirCarrito" class="cart-float">
+        🛒 <span id="cantidadProductos">0</span>
+    </button>
+
+    <aside id="carrito" class="carrito">
+        <div class="carrito-header">
+            <div>
+                <span class="eyebrow">PEDIDO</span>
+                <h2>Mi Carrito</h2>
+            </div>
+            <button id="cerrarCarrito" class="icon-button">✕</button>
+        </div>
+
+        <div id="listaCarrito" class="lista-carrito"></div>
+
+        <div id="carritoVacio" class="carrito-empty">
+            <span>🛒</span>
+            <p>Tu carrito está vacío.</p>
+        </div>
+
+        <div class="carrito-footer">
+            <div class="total-row">
+                <span>Total</span>
+                <strong id="total">$0</strong>
+            </div>
+            <button id="enviarWhatsapp" class="btn whatsapp-button">
+                Finalizar pedido por WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+    <script src="carrito.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulces | El Tazón</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+    <header>
+        <nav class="navbar">
+            <a class="logo" href="El tazon.html">☕ El Tazón</a>
+            <a class="btn btn-nav" href="index.html#menu">Menú</a>
+        </nav>
+    </header>
+
+    <!-- =========================
+         ENCABEZADO DE PÁGINA
+    ========================== -->
+    <main>
+        <section class="catalogo-page">
+            <div class="catalogo-header">
+                <a class="btn btn-outline" href="index.html">← Volver</a>
+                <span class="eyebrow">EL TAZÓN</span>
+                <h1>Dulces</h1>
+                <p>Tortas, cookies y postres.</p>
+            </div>
+            <div class="productos"></div>
+        </section>
+    </main>
+
+    <!-- =========================
+         BOTÓN FLOTANTE Y CARRITO
+    ========================== -->
+    <button id="abrirCarrito" class="cart-float">
+        🛒 <span id="cantidadProductos">0</span>
+    </button>
+
+    <aside class="carrito" id="carrito">
+        <div class="carrito-header">
+            <div>
+                <span class="eyebrow">PEDIDO</span>
+                <h2>Mi carrito</h2>
+            </div>
+            <button id="cerrarCarrito" class="icon-button">✕</button>
+        </div>
+
+        <div id="listaCarrito" class="lista-carrito"></div>
+
+        <div id="carritoVacio" class="carrito-empty">
+            <span>🛒</span>
+            <p>Tu carrito está vacío.</p>
+        </div>
+
+        <div class="carrito-footer">
+            <div class="total-row">
+                <span>Total</span>
+                <strong id="total">$0</strong>
+            </div>
+            <button id="enviarWhatsapp" class="btn whatsapp-button">Finalizar pedido por WhatsApp</button>
+        </div>
+    </aside>
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+    <script src="carrito.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
+<!-- =========================
+     CATÁLOGO DE PRODUCTOS DULCES
+========================== -->
+<section class="catalogo">
+
+    <div class="section-heading">
+        <span>DULCES</span>
+        <h1>Algo dulce para acompañar tu café</h1>
+        <p>Elegí tu favorito y agregalo al carrito.</p>
+    </div>
+
+    <div class="productos">
+
+        <!-- PORCIÓN DE TORTA -->
+        <article class="producto reveal visible">
+            <div class="producto-imagen-foto foto-torta">
+                <img src="img/selvanegra.jpeg" alt="Porción de Torta">
+            </div>
+            <h3>Porción de torta</h3>
+            <p>Según disponibilidad.</p>
+            <strong>$9.500</strong>
+            <button onclick="agregarProducto('Porción de torta', 9500)">
+                🛒 Agregar al carrito
+            </button>
+        </article>
+
+        <!-- BUDÍN -->
+        <article class="producto">
+            <div class="producto-imagen">🍞</div>
+            <h3>Budín</h3>
+            <p>Porción de budín.</p>
+            <strong>$4.500</strong>
+            <button onclick="agregarProducto('Budín', 4500)">
+                🛒 Agregar al carrito
+            </button>
+        </article>
+
+        <!-- COOKIES -->
+        <article class="producto">
+            <div class="producto-imagen">🍪</div>
+            <h3>Cookies</h3>
+            <p>Cookies artesanales.</p>
+            <strong>$4.500</strong>
+            <button onclick="agregarProducto('Cookies', 4500)">
+                🛒 Agregar al carrito
+            </button>
+        </article>
+
+        <!-- COOKIES RELLENAS -->
+        <article class="producto">
+            <div class="producto-imagen">🍪</div>
+            <h3>Cookies rellenas</h3>
+            <p>Cookies rellenas.</p>
+            <strong>$4.500</strong>
+            <button onclick="agregarProducto('Cookies rellenas', 4500)">
+                🛒 Agregar al carrito
+            </button>
+        </article>
+
+        <!-- ALFAJORES -->
+        <article class="producto">
+            <div class="producto-imagen">🍪</div>
+            <h3>Alfajores</h3>
+            <p>Alfajores artesanales.</p>
+            <strong>$4.500</strong>
+            <button onclick="agregarProducto('Alfajores', 4500)">
+                🛒 Agregar al carrito
+            </button>
+        </article>
+
+        <!-- CROISSANT BICOLOR DULCE -->
+        <article class="producto">
+            <div class="producto-imagen">🥐</div>
+            <h3>Croissant bicolor dulce</h3>
+            <p>
+                Relleno con Nutella y crocante de maní,
+                o crema pastelera y frambuesa/pistacho.
+            </p>
+            <strong>$9.500</strong>
+            <button onclick="agregarProducto('Croissant bicolor dulce', 9500)">
+                🛒 Agregar al carrito
+            </button>
+        </article>
+
+        <!-- MUFFINS RELLENOS -->
+        <article class="producto">
+            <div class="producto-imagen">🧁</div>
+            <h3>Muffins rellenos</h3>
+            <p>
+                Vainilla relleno con manzana o frambuesa,
+                y chocolate relleno con dulce de leche.
+            </p>
+            <strong>$4.500</strong>
+            <button onclick="agregarProducto('Muffins rellenos', 4500)">
+                🛒 Agregar al carrito
+            </button>
+        </article>
+
+        <!-- MEDIALUNAS -->
+        <article class="producto">
+            <div class="producto-imagen">🥐</div>
+            <h3>Medialunas</h3>
+            <p>Medialunas clásicas.</p>
+            <strong>$2.300</strong>
+            <button onclick="agregarProducto('Medialunas', 2300)">
+                🛒 Agregar al carrito
+            </button>
+        </article>
+
+        <!-- CROISSANT -->
+        <article class="producto">
+            <div class="producto-imagen">🥐</div>
+            <h3>Croissant</h3>
+            <p>Croissant clásico.</p>
+            <strong>$5.100</strong>
+            <button onclick="agregarProducto('Croissant', 5100)">
+                🛒 Agregar al carrito
+            </button>
+        </article>
+
+        <!-- CROISSANT BICOLOR -->
+        <article class="producto">
+            <div class="producto-imagen">🥐</div>
+            <h3>Croissant bicolor</h3>
+            <p>Croissant bicolor.</p>
+            <strong>$5.500</strong>
+            <button onclick="agregarProducto('Croissant bicolor', 5500)">
+                🛒 Agregar al carrito
+            </button>
+        </article>
+
+        <!-- MEDIALUNAS SIN TACC -->
+        <article class="producto">
+            <div class="producto-imagen">🥐</div>
+            <h3>Medialunas sin TACC</h3>
+            <p>Porción de 2 unidades.</p>
+            <strong>$4.000</strong>
+            <button onclick="agregarProducto('Medialunas sin TACC', 4000)">
+                🛒 Agregar al carrito
+            </button>
+        </article>
+
+        <!-- ROLL DE CANELA -->
+        <article class="producto">
+            <div class="producto-imagen">🍪</div>
+            <h3>Roll de canela</h3>
+            <strong>$6.500</strong>
+            <button onclick="agregarProducto('Roll de canela', 6500)">
+                🛒 Agregar al carrito
+            </button>
+        </article>
+
+    </div>
+
+</section>
