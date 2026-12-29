@@ -1,7 +1,7 @@
 // Carrito único para todas las páginas.
 (() => {
     const STORAGE_KEY = "elTazonCarrito";
-    const WHATSAPP = "3513547373";
+    const WHATSAPP = "5493513547373";
     let carrito = cargar();
 
     const $ = selector => document.querySelector(selector);
