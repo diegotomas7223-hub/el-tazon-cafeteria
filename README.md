@@ -2,6 +2,8 @@
 
 Sitio web de El Tazón, una cafetería de Córdoba, Argentina. Permite ver el menú por categorías, armar un pedido y enviarlo por WhatsApp.
 
+**Sitio publicado:** [eltazon.net](https://eltazon.net/)
+
 ## Funcionalidades
 
 - Menú dividido en seis categorías: combos, cafés, dulces, salados, almuerzo y bebidas.
